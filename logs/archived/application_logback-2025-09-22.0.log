@@ -1,0 +1,849 @@
+2025-09-22 16:42:26 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 16:42:26 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 24976 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 16:42:26 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 16:42:27 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 16:42:28 [main] INFO  : Finished Spring Data repository scanning in 124 ms. Found 4 JPA repository interfaces.
+2025-09-22 16:42:29 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 16:42:29 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 16:42:29 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 16:42:29 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 16:42:29 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 16:42:30 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@514dc5f4
+2025-09-22 16:42:30 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 16:42:30 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 16:42:30 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 16:42:31 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 16:42:31 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 16:42:32 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 16:42:32 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 16:42:32 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 16:42:33 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 7.929 seconds (process running for 9.568)
+2025-09-22 16:42:34 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 16:42:34 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 16:42:34 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 16:42:48 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 16:42:48 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 19304 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 16:42:48 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 16:42:49 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 16:42:49 [main] INFO  : Finished Spring Data repository scanning in 58 ms. Found 4 JPA repository interfaces.
+2025-09-22 16:42:49 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 16:42:49 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 16:42:49 [main] INFO  : Starting service [Tomcat]
+2025-09-22 16:42:49 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 16:42:49 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 16:42:49 [main] INFO  : Root WebApplicationContext: initialization completed in 1357 ms
+2025-09-22 16:42:49 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 16:42:49 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 16:42:49 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 16:42:50 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 16:42:50 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 16:42:50 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@25823192
+2025-09-22 16:42:50 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 16:42:50 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 16:42:50 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 16:42:51 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 16:42:51 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 16:42:51 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 16:42:51 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 16:42:51 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 16:42:52 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 16:42:52 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 16:42:52 [main] INFO  : Started ApiposandroidsuiteApplication in 4.694 seconds (process running for 5.21)
+2025-09-22 16:43:38 [http-nio-8080-exec-1] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 16:43:38 [http-nio-8080-exec-1] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 16:43:38 [http-nio-8080-exec-1] INFO  : Completed initialization in 1 ms
+2025-09-22 16:43:40 [http-nio-8080-exec-9] INFO  : Init duration for springdoc-openapi is: 825 ms
+2025-09-22 16:43:55 [http-nio-8080-exec-10] INFO  : Log level: INFO
+2025-09-22 16:43:55 [http-nio-8080-exec-10] ERROR : Log level: ERROR
+2025-09-22 16:43:55 [http-nio-8080-exec-10] WARN  : Log level: WARN
+2025-09-22 16:44:36 [http-nio-8080-exec-1] INFO  : Log level: INFO
+2025-09-22 16:44:36 [http-nio-8080-exec-1] ERROR : Log level: ERROR
+2025-09-22 16:44:36 [http-nio-8080-exec-1] WARN  : Log level: WARN
+2025-09-22 16:47:24 [SpringApplicationShutdownHook] INFO  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22 16:47:24 [tomcat-shutdown] INFO  : Graceful shutdown complete
+2025-09-22 16:47:24 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 16:47:24 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 16:47:24 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 16:47:51 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 16:47:51 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 27176 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 16:47:51 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 16:47:53 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 16:47:53 [main] INFO  : Finished Spring Data repository scanning in 100 ms. Found 4 JPA repository interfaces.
+2025-09-22 16:47:54 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 16:47:54 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 16:47:54 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 16:47:55 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 16:47:55 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 16:47:55 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@633a11eb
+2025-09-22 16:47:55 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 16:47:55 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 16:47:55 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 16:47:57 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 16:47:58 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 16:47:58 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 16:47:58 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 16:47:59 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 16:48:00 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 9.203 seconds (process running for 12.166)
+2025-09-22 16:48:01 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 16:48:01 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 16:48:01 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 16:48:20 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 16:48:20 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 37284 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 16:48:20 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 16:48:20 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 16:48:20 [main] INFO  : Finished Spring Data repository scanning in 59 ms. Found 4 JPA repository interfaces.
+2025-09-22 16:48:21 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 16:48:21 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 16:48:21 [main] INFO  : Starting service [Tomcat]
+2025-09-22 16:48:21 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 16:48:21 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 16:48:21 [main] INFO  : Root WebApplicationContext: initialization completed in 1270 ms
+2025-09-22 16:48:21 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 16:48:21 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 16:48:21 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 16:48:21 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 16:48:21 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 16:48:22 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5c25daad
+2025-09-22 16:48:22 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 16:48:22 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 16:48:22 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 16:48:23 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 16:48:23 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 16:48:23 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 16:48:23 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 16:48:23 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 16:48:24 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 16:48:24 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 16:48:24 [main] INFO  : Started ApiposandroidsuiteApplication in 4.67 seconds (process running for 5.128)
+2025-09-22 16:48:33 [http-nio-8080-exec-2] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 16:48:33 [http-nio-8080-exec-2] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 16:48:33 [http-nio-8080-exec-2] INFO  : Completed initialization in 2 ms
+2025-09-22 16:48:33 [http-nio-8080-exec-2] ERROR : Unauthorized error: Full authentication is required to access this resource
+2025-09-22 16:48:55 [http-nio-8080-exec-4] ERROR : Unauthorized error: Full authentication is required to access this resource
+2025-09-22 16:58:43 [http-nio-8080-exec-7] ERROR : Unauthorized error: Full authentication is required to access this resource
+2025-09-22 17:01:16 [SpringApplicationShutdownHook] INFO  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22 17:01:16 [tomcat-shutdown] INFO  : Graceful shutdown complete
+2025-09-22 17:01:16 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:01:16 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:01:16 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:01:38 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:01:38 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 25932 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:01:38 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:01:40 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:01:40 [main] INFO  : Finished Spring Data repository scanning in 117 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:01:41 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:01:41 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:01:41 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:01:42 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:01:42 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:01:42 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1f85904a
+2025-09-22 17:01:42 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:01:42 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:01:42 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:01:44 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:01:44 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:01:44 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:01:44 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:01:45 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:01:46 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 8.964 seconds (process running for 10.546)
+2025-09-22 17:01:47 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:01:47 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:01:47 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:02:09 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:02:09 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 19280 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:02:09 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:02:10 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:02:10 [main] INFO  : Finished Spring Data repository scanning in 69 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:02:10 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 17:02:10 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:02:10 [main] INFO  : Starting service [Tomcat]
+2025-09-22 17:02:10 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 17:02:10 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 17:02:10 [main] INFO  : Root WebApplicationContext: initialization completed in 1273 ms
+2025-09-22 17:02:10 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:02:10 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:02:10 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:02:11 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:02:11 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:02:11 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@32e7b78d
+2025-09-22 17:02:11 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:02:11 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:02:11 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:02:12 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:02:12 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:02:12 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:02:12 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:02:13 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:02:13 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:02:13 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 17:02:13 [main] INFO  : Started ApiposandroidsuiteApplication in 4.726 seconds (process running for 5.189)
+2025-09-22 17:03:18 [http-nio-8080-exec-2] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 17:03:18 [http-nio-8080-exec-2] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 17:03:18 [http-nio-8080-exec-2] INFO  : Completed initialization in 1 ms
+2025-09-22 17:03:19 [http-nio-8080-exec-2] ERROR : Unauthorized error: Full authentication is required to access this resource
+2025-09-22 17:11:13 [SpringApplicationShutdownHook] INFO  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22 17:11:14 [tomcat-shutdown] INFO  : Graceful shutdown complete
+2025-09-22 17:11:14 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:11:14 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:11:14 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:12:18 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:12:18 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 40928 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:12:18 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:12:20 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:12:20 [main] INFO  : Finished Spring Data repository scanning in 90 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:12:21 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:12:21 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:12:21 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:12:22 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:12:22 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:12:22 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@d190639
+2025-09-22 17:12:22 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:12:22 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:12:22 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:12:24 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:12:24 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:12:24 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:12:24 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:12:25 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:12:26 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 8.693 seconds (process running for 10.371)
+2025-09-22 17:12:27 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:12:27 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:12:27 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:12:42 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:12:42 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 40472 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:12:42 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:12:43 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:12:43 [main] INFO  : Finished Spring Data repository scanning in 60 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:12:43 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 17:12:43 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:12:43 [main] INFO  : Starting service [Tomcat]
+2025-09-22 17:12:43 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 17:12:43 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 17:12:43 [main] INFO  : Root WebApplicationContext: initialization completed in 1270 ms
+2025-09-22 17:12:43 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:12:43 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:12:44 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:12:44 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:12:44 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:12:44 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@653e7b
+2025-09-22 17:12:44 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:12:44 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:12:44 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:12:45 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:12:45 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:12:46 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:12:46 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:12:46 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:12:46 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:12:46 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 17:12:46 [main] INFO  : Started ApiposandroidsuiteApplication in 4.839 seconds (process running for 5.343)
+2025-09-22 17:12:52 [http-nio-8080-exec-1] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 17:12:52 [http-nio-8080-exec-1] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 17:12:52 [http-nio-8080-exec-1] INFO  : Completed initialization in 1 ms
+2025-09-22 17:12:53 [http-nio-8080-exec-9] INFO  : Init duration for springdoc-openapi is: 863 ms
+2025-09-22 17:14:13 [http-nio-8080-exec-7] ERROR : Unauthorized error: Full authentication is required to access this resource
+2025-09-22 17:15:16 [http-nio-8080-exec-3] ERROR : Unauthorized error: Full authentication is required to access this resource
+2025-09-22 17:17:16 [SpringApplicationShutdownHook] INFO  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22 17:17:16 [tomcat-shutdown] INFO  : Graceful shutdown complete
+2025-09-22 17:17:16 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:17:16 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:17:16 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:18:02 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:18:02 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 22544 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:18:02 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:18:03 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:18:03 [main] INFO  : Finished Spring Data repository scanning in 97 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:18:04 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:18:04 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:18:04 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:18:04 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:18:04 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:18:05 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3856d0cb
+2025-09-22 17:18:05 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:18:05 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:18:05 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:18:06 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:18:06 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:18:07 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:18:07 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:18:07 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:18:08 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 7.485 seconds (process running for 8.864)
+2025-09-22 17:18:09 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:18:09 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:18:09 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:18:29 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:18:29 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 28444 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:18:29 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:18:29 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:18:29 [main] INFO  : Finished Spring Data repository scanning in 55 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:18:30 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 17:18:30 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:18:30 [main] INFO  : Starting service [Tomcat]
+2025-09-22 17:18:30 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 17:18:30 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 17:18:30 [main] INFO  : Root WebApplicationContext: initialization completed in 1265 ms
+2025-09-22 17:18:30 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:18:30 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:18:30 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:18:30 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:18:30 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:18:31 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2474df51
+2025-09-22 17:18:31 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:18:31 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:18:31 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:18:31 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:18:32 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:18:32 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:18:32 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:18:32 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:18:33 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:18:33 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 17:18:33 [main] INFO  : Started ApiposandroidsuiteApplication in 4.491 seconds (process running for 4.92)
+2025-09-22 17:19:36 [http-nio-8080-exec-2] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 17:19:36 [http-nio-8080-exec-2] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 17:19:36 [http-nio-8080-exec-2] INFO  : Completed initialization in 0 ms
+2025-09-22 17:19:37 [http-nio-8080-exec-2] ERROR : Log level: ERROR, Current CallableStatement ou was not a ResultSet, but getResultList was called
+2025-09-22 17:27:19 [SpringApplicationShutdownHook] INFO  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22 17:27:19 [tomcat-shutdown] INFO  : Graceful shutdown complete
+2025-09-22 17:27:19 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:27:19 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:27:19 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:27:44 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:27:44 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 33664 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:27:44 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:27:46 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:27:46 [main] INFO  : Finished Spring Data repository scanning in 174 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:27:47 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:27:48 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:27:48 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:27:49 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:27:49 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:27:49 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1f85904a
+2025-09-22 17:27:49 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:27:50 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:27:50 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:27:52 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:27:52 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:27:53 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:27:53 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:27:54 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:27:56 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 12.886 seconds (process running for 14.941)
+2025-09-22 17:27:57 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:27:57 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:27:57 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:28:53 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:28:53 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 23428 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:28:53 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:28:54 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:28:54 [main] INFO  : Finished Spring Data repository scanning in 64 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:28:55 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 17:28:55 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:28:55 [main] INFO  : Starting service [Tomcat]
+2025-09-22 17:28:55 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 17:28:55 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 17:28:55 [main] INFO  : Root WebApplicationContext: initialization completed in 1346 ms
+2025-09-22 17:28:55 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:28:55 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:28:55 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:28:55 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:28:55 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:28:56 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4e51eda7
+2025-09-22 17:28:56 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:28:56 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:28:56 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:28:56 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:28:57 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:28:57 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:28:57 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:28:57 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:28:58 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:28:58 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 17:28:58 [main] INFO  : Started ApiposandroidsuiteApplication in 4.742 seconds (process running for 5.206)
+2025-09-22 17:29:07 [http-nio-8080-exec-2] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 17:29:07 [http-nio-8080-exec-2] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 17:29:07 [http-nio-8080-exec-2] INFO  : Completed initialization in 1 ms
+2025-09-22 17:29:07 [http-nio-8080-exec-2] ERROR : Log level: ERROR, Named parameter [response] is not registered with this procedure call
+2025-09-22 17:30:07 [SpringApplicationShutdownHook] INFO  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22 17:30:07 [tomcat-shutdown] INFO  : Graceful shutdown complete
+2025-09-22 17:30:07 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:30:07 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:30:07 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:30:36 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:30:36 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 27596 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:30:36 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:30:38 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:30:38 [main] INFO  : Finished Spring Data repository scanning in 114 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:30:39 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:30:39 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:30:39 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:30:40 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:30:40 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:30:41 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4910afdf
+2025-09-22 17:30:41 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:30:41 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:30:41 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:30:43 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:30:43 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:30:44 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:30:44 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:30:45 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:30:47 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 11.608 seconds (process running for 14.992)
+2025-09-22 17:30:48 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:30:48 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:30:48 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:31:41 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:31:41 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 18680 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:31:41 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:31:42 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:31:42 [main] INFO  : Finished Spring Data repository scanning in 67 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:31:43 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 17:31:43 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:31:43 [main] INFO  : Starting service [Tomcat]
+2025-09-22 17:31:43 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 17:31:43 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 17:31:43 [main] INFO  : Root WebApplicationContext: initialization completed in 1351 ms
+2025-09-22 17:31:43 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:31:43 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:31:43 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:31:43 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:31:43 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:31:43 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3c97f5e9
+2025-09-22 17:31:43 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:31:43 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:31:43 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:31:44 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:31:45 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:31:45 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:31:45 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:31:45 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:31:46 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:31:46 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 17:31:46 [main] INFO  : Started ApiposandroidsuiteApplication in 5.176 seconds (process running for 5.626)
+2025-09-22 17:31:55 [http-nio-8080-exec-1] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 17:31:55 [http-nio-8080-exec-1] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 17:31:55 [http-nio-8080-exec-1] INFO  : Completed initialization in 2 ms
+2025-09-22 17:31:55 [http-nio-8080-exec-1] ERROR : Log level: ERROR, Named parameter [RESPONSE] is not registered with this procedure call
+2025-09-22 17:33:49 [SpringApplicationShutdownHook] INFO  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22 17:33:49 [tomcat-shutdown] INFO  : Graceful shutdown complete
+2025-09-22 17:33:49 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:33:49 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:33:49 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:34:15 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:34:15 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 25532 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:34:15 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:34:18 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:34:19 [main] INFO  : Finished Spring Data repository scanning in 245 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:34:20 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:34:21 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:34:21 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:34:22 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:34:22 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:34:22 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@45cb5307
+2025-09-22 17:34:22 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:34:23 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:34:23 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:34:25 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:34:25 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:34:26 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:34:26 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:34:26 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:34:28 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 14.088 seconds (process running for 16.091)
+2025-09-22 17:34:29 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:34:29 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:34:29 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:39:34 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:39:34 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 31824 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:39:34 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:39:36 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:39:36 [main] INFO  : Finished Spring Data repository scanning in 117 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:39:38 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:39:38 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:39:38 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:39:38 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:39:38 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:39:39 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4bf10fe1
+2025-09-22 17:39:39 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:39:39 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:39:39 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:39:40 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:39:41 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:39:42 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:39:42 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:39:42 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:39:44 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 10.379 seconds (process running for 12.42)
+2025-09-22 17:39:44 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:39:44 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:39:44 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:40:02 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:40:02 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 41636 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:40:02 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:40:03 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:40:03 [main] INFO  : Finished Spring Data repository scanning in 69 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:40:04 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 17:40:04 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:40:04 [main] INFO  : Starting service [Tomcat]
+2025-09-22 17:40:04 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 17:40:04 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 17:40:04 [main] INFO  : Root WebApplicationContext: initialization completed in 1486 ms
+2025-09-22 17:40:04 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:40:04 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:40:04 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:40:04 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:40:04 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:40:05 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@653e7b
+2025-09-22 17:40:05 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:40:05 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:40:05 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:40:06 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:40:06 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:40:06 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:40:06 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:40:06 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:40:07 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:40:07 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 17:40:07 [main] INFO  : Started ApiposandroidsuiteApplication in 5.046 seconds (process running for 5.597)
+2025-09-22 17:40:16 [http-nio-8080-exec-2] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 17:40:16 [http-nio-8080-exec-2] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 17:40:16 [http-nio-8080-exec-2] INFO  : Completed initialization in 2 ms
+2025-09-22 17:40:18 [http-nio-8080-exec-9] INFO  : Init duration for springdoc-openapi is: 652 ms
+2025-09-22 17:40:46 [http-nio-8080-exec-10] ERROR : Unauthorized error: Full authentication is required to access this resource
+2025-09-22 17:51:34 [SpringApplicationShutdownHook] INFO  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22 17:51:34 [tomcat-shutdown] INFO  : Graceful shutdown complete
+2025-09-22 17:51:34 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:51:34 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:51:34 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:51:55 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:51:55 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 12156 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:51:55 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:51:57 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:51:57 [main] INFO  : Finished Spring Data repository scanning in 89 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:51:58 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:51:58 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:51:58 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:51:59 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:51:59 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:51:59 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5f82209e
+2025-09-22 17:51:59 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:51:59 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:51:59 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:52:00 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:52:01 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:52:01 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:52:01 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:52:02 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:52:03 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 8.012 seconds (process running for 9.452)
+2025-09-22 17:52:04 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:52:04 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:52:04 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:52:20 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:52:20 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 22400 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:52:20 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:52:21 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:52:21 [main] INFO  : Finished Spring Data repository scanning in 84 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:52:22 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 17:52:22 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:52:22 [main] INFO  : Starting service [Tomcat]
+2025-09-22 17:52:22 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 17:52:22 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 17:52:22 [main] INFO  : Root WebApplicationContext: initialization completed in 1475 ms
+2025-09-22 17:52:22 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:52:22 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:52:22 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:52:22 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:52:22 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:52:22 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@653e7b
+2025-09-22 17:52:22 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:52:22 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:52:22 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:52:23 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:52:24 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:52:24 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:52:24 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:52:24 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:52:25 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:52:25 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 17:52:25 [main] INFO  : Started ApiposandroidsuiteApplication in 4.956 seconds (process running for 5.437)
+2025-09-22 17:52:39 [http-nio-8080-exec-2] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 17:52:39 [http-nio-8080-exec-2] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 17:52:39 [http-nio-8080-exec-2] INFO  : Completed initialization in 2 ms
+2025-09-22 17:52:40 [http-nio-8080-exec-2] ERROR : Log level: ERROR, Positional parameter [1] is not registered with this procedure call
+2025-09-22 17:54:17 [SpringApplicationShutdownHook] INFO  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22 17:54:17 [tomcat-shutdown] INFO  : Graceful shutdown complete
+2025-09-22 17:54:17 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:54:17 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:54:17 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:54:39 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:54:39 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 39136 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:54:39 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:54:40 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:54:40 [main] INFO  : Finished Spring Data repository scanning in 108 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:54:41 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:54:42 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:54:42 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:54:42 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:54:42 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:54:43 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@45f8415b
+2025-09-22 17:54:43 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:54:43 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:54:43 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:54:44 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:54:44 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:54:45 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:54:45 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:54:45 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:54:46 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 8.613 seconds (process running for 10.1)
+2025-09-22 17:54:47 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:54:47 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:54:47 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:55:03 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:55:03 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 11864 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:55:03 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:55:04 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:55:04 [main] INFO  : Finished Spring Data repository scanning in 70 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:55:05 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 17:55:05 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:55:05 [main] INFO  : Starting service [Tomcat]
+2025-09-22 17:55:05 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 17:55:05 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 17:55:05 [main] INFO  : Root WebApplicationContext: initialization completed in 1438 ms
+2025-09-22 17:55:05 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:55:05 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:55:05 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:55:05 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:55:05 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:55:06 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@653e7b
+2025-09-22 17:55:06 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:55:06 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:55:06 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:55:07 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:55:07 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:55:07 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:55:07 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:55:07 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:55:08 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:55:08 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 17:55:08 [main] INFO  : Started ApiposandroidsuiteApplication in 4.887 seconds (process running for 5.442)
+2025-09-22 17:55:16 [http-nio-8080-exec-2] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 17:55:16 [http-nio-8080-exec-2] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 17:55:16 [http-nio-8080-exec-2] INFO  : Completed initialization in 0 ms
+2025-09-22 17:58:16 [SpringApplicationShutdownHook] INFO  : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-22 17:58:16 [tomcat-shutdown] INFO  : Graceful shutdown complete
+2025-09-22 17:58:16 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:58:16 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:58:16 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:58:45 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:58:45 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 24.0.2 with PID 3204 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:58:45 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:58:47 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:58:47 [main] INFO  : Finished Spring Data repository scanning in 85 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:58:48 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:58:48 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:58:48 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:58:48 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:58:48 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:58:49 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@73aae7a
+2025-09-22 17:58:49 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:58:49 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:58:49 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:58:50 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:58:50 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:58:51 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:58:51 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:58:51 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:58:52 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 7.535 seconds (process running for 8.837)
+2025-09-22 17:58:53 [SpringApplicationShutdownHook] INFO  : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:58:53 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-22 17:58:53 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-22 17:59:08 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-09-22 17:59:08 [main] INFO  : Starting ApiposandroidsuiteApplication using Java 24.0.2 with PID 39992 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-22 17:59:08 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-22 17:59:09 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 17:59:09 [main] INFO  : Finished Spring Data repository scanning in 79 ms. Found 4 JPA repository interfaces.
+2025-09-22 17:59:10 [main] INFO  : Tomcat initialized with port 8080 (http)
+2025-09-22 17:59:10 [main] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:59:10 [main] INFO  : Starting service [Tomcat]
+2025-09-22 17:59:10 [main] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-22 17:59:10 [main] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-22 17:59:10 [main] INFO  : Root WebApplicationContext: initialization completed in 1423 ms
+2025-09-22 17:59:10 [main] INFO  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 17:59:10 [main] INFO  : HHH000412: Hibernate ORM core version 6.6.26.Final
+2025-09-22 17:59:10 [main] INFO  : HHH000026: Second-level cache disabled
+2025-09-22 17:59:10 [main] INFO  : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-22 17:59:10 [main] INFO  : HikariPool-1 - Starting...
+2025-09-22 17:59:10 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@653e7b
+2025-09-22 17:59:10 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-22 17:59:11 [main] WARN  : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-22 17:59:11 [main] INFO  : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-22 17:59:11 [main] INFO  : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-22 17:59:12 [main] INFO  : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 17:59:12 [main] INFO  : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2025-09-22 17:59:12 [main] WARN  : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2025-09-22 17:59:12 [main] WARN  : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 17:59:13 [main] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 17:59:13 [main] INFO  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-22 17:59:13 [main] INFO  : Started ApiposandroidsuiteApplication in 4.942 seconds (process running for 5.381)
+2025-09-22 17:59:33 [http-nio-8080-exec-2] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-22 17:59:33 [http-nio-8080-exec-2] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-22 17:59:33 [http-nio-8080-exec-2] INFO  : Completed initialization in 2 ms
+2025-09-22 17:59:34 [http-nio-8080-exec-2] ERROR : Log level: ERROR, Current CallableStatement ou was not a ResultSet, but getResultList was called

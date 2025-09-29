@@ -1,0 +1,47 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package com.sonda.mastercard.api.apiposandroidsuite.payload.response;
+
+import java.util.HashMap;
+import java.util.Map;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+
+/**
+ *
+ * @author jorge.cisneros
+ */
+public class ResponseHandler {
+
+    public static ResponseEntity<Object> generateResponse(String message, HttpStatus status, Object responseObj,
+            int count) {
+        Map<String, Object> map = new HashMap<String, Object>();
+        map.put("message", message);
+        map.put("status", status.value());
+        map.put("data", responseObj);
+        map.put("Total Character Count", count);
+
+        return new ResponseEntity<Object>(map, status);
+    }
+
+    public static ResponseEntity<Object> generateResponse(String message, HttpStatus status, Object responseObj) {
+        Map<String, Object> map = new HashMap<String, Object>();
+        map.put("message", message);
+        map.put("status", status.value());
+        map.put("data", responseObj);
+
+        return new ResponseEntity<Object>(map, status);
+    }
+    
+    public static ResponseEntity<Object> generateResponse(MessageResponse message, HttpStatus status, Object responseObj) {
+        Map<String, Object> map = new HashMap<String, Object>();
+        map.put("message", message);
+        map.put("status", status.value());
+        map.put("data", responseObj);
+
+        return new ResponseEntity<Object>(map, status);
+    }
+
+}

@@ -1,0 +1,43 @@
+2025-09-29 10:06:32 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 25 with PID 36296 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-29 10:06:32 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-29 10:06:32 [main] DEBUG : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@a567e72
+2025-09-29 10:06:35 [main] INFO  : HikariPool-1 - Starting...
+2025-09-29 10:06:36 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@47c5cbf2
+2025-09-29 10:06:36 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-29 10:06:40 [main] DEBUG : 23 mappings in 'requestMappingHandlerMapping'
+2025-09-29 10:06:41 [main] DEBUG : Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-09-29 10:06:41 [main] DEBUG : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-09-29 10:06:41 [main] DEBUG : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-09-29 10:06:42 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 10.871 seconds (process running for 12.455)
+2025-09-29 10:06:43 [SpringApplicationShutdownHook] DEBUG : Closing org.springframework.web.context.support.GenericWebApplicationContext@a567e72, started on Mon Sep 29 10:06:32 EST 2025
+2025-09-29 10:06:43 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-29 10:06:43 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-29 10:07:14 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 25 with PID 29764 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-29 10:07:14 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-29 10:07:14 [main] DEBUG : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@a567e72
+2025-09-29 10:07:17 [main] INFO  : HikariPool-1 - Starting...
+2025-09-29 10:07:17 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4d0b7fd5
+2025-09-29 10:07:17 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-29 10:07:19 [main] DEBUG : 23 mappings in 'requestMappingHandlerMapping'
+2025-09-29 10:07:19 [main] DEBUG : Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-09-29 10:07:20 [main] DEBUG : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-09-29 10:07:20 [main] DEBUG : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-09-29 10:07:20 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 6.392 seconds (process running for 7.385)
+2025-09-29 10:07:21 [SpringApplicationShutdownHook] DEBUG : Closing org.springframework.web.context.support.GenericWebApplicationContext@a567e72, started on Mon Sep 29 10:07:14 EST 2025
+2025-09-29 10:07:21 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-29 10:07:21 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-29 10:24:05 [restartedMain] INFO  : Starting ApiposandroidsuiteApplication using Java 25 with PID 36504 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-29 10:24:05 [restartedMain] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-29 10:24:07 [restartedMain] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-29 10:24:07 [restartedMain] INFO  : Starting service [Tomcat]
+2025-09-29 10:24:07 [restartedMain] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-29 10:24:07 [restartedMain] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-29 10:24:07 [restartedMain] INFO  : HikariPool-1 - Starting...
+2025-09-29 10:24:07 [restartedMain] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@41fe5eb1
+2025-09-29 10:24:07 [restartedMain] INFO  : HikariPool-1 - Start completed.
+2025-09-29 10:24:09 [restartedMain] DEBUG : 23 mappings in 'requestMappingHandlerMapping'
+2025-09-29 10:24:09 [restartedMain] DEBUG : Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-09-29 10:24:09 [restartedMain] DEBUG : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-09-29 10:24:09 [restartedMain] DEBUG : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-09-29 10:24:09 [restartedMain] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-29 10:24:09 [restartedMain] INFO  : Started ApiposandroidsuiteApplication in 4.345 seconds (process running for 4.821)

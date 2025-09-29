@@ -1,0 +1,237 @@
+2025-09-26 10:09:30 [main] INFO  : Starting ApiposandroidsuiteApplicationTests using Java 25 with PID 440 (started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-26 10:09:30 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-26 10:09:30 [main] DEBUG : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@a567e72
+2025-09-26 10:09:34 [main] INFO  : HikariPool-1 - Starting...
+2025-09-26 10:09:35 [main] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6338afe2
+2025-09-26 10:09:35 [main] INFO  : HikariPool-1 - Start completed.
+2025-09-26 10:09:39 [main] DEBUG : 23 mappings in 'requestMappingHandlerMapping'
+2025-09-26 10:09:39 [main] DEBUG : Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-09-26 10:09:39 [main] DEBUG : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-09-26 10:09:39 [main] DEBUG : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-09-26 10:09:40 [main] INFO  : Started ApiposandroidsuiteApplicationTests in 10.7 seconds (process running for 12.497)
+2025-09-26 10:09:41 [SpringApplicationShutdownHook] DEBUG : Closing org.springframework.web.context.support.GenericWebApplicationContext@a567e72, started on Fri Sep 26 10:09:30 EST 2025
+2025-09-26 10:09:41 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-26 10:09:41 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
+2025-09-26 10:11:08 [restartedMain] INFO  : Starting ApiposandroidsuiteApplication using Java 25 with PID 27872 (C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite\target\classes started by jorge.cisneros in C:\PROYECTOSDEVSONDA\apiposandroidsuite\apiposandroidsuite)
+2025-09-26 10:11:08 [restartedMain] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-09-26 10:11:09 [restartedMain] INFO  : Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-26 10:11:09 [restartedMain] INFO  : Starting service [Tomcat]
+2025-09-26 10:11:09 [restartedMain] INFO  : Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-26 10:11:09 [restartedMain] INFO  : Initializing Spring embedded WebApplicationContext
+2025-09-26 10:11:10 [restartedMain] INFO  : HikariPool-1 - Starting...
+2025-09-26 10:11:10 [restartedMain] INFO  : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4e5d67fc
+2025-09-26 10:11:10 [restartedMain] INFO  : HikariPool-1 - Start completed.
+2025-09-26 10:11:12 [restartedMain] DEBUG : 23 mappings in 'requestMappingHandlerMapping'
+2025-09-26 10:11:12 [restartedMain] DEBUG : Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-09-26 10:11:12 [restartedMain] DEBUG : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-09-26 10:11:12 [restartedMain] DEBUG : ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-09-26 10:11:12 [restartedMain] INFO  : Starting ProtocolHandler ["http-nio-8080"]
+2025-09-26 10:11:12 [restartedMain] INFO  : Started ApiposandroidsuiteApplication in 4.903 seconds (process running for 5.405)
+2025-09-26 10:13:11 [http-nio-8080-exec-3] INFO  : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-26 10:13:11 [http-nio-8080-exec-3] INFO  : Initializing Servlet 'dispatcherServlet'
+2025-09-26 10:13:11 [http-nio-8080-exec-3] DEBUG : Detected StandardServletMultipartResolver
+2025-09-26 10:13:11 [http-nio-8080-exec-3] DEBUG : Detected AcceptHeaderLocaleResolver
+2025-09-26 10:13:11 [http-nio-8080-exec-3] DEBUG : Detected FixedThemeResolver
+2025-09-26 10:13:11 [http-nio-8080-exec-3] DEBUG : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@42e1a42
+2025-09-26 10:13:11 [http-nio-8080-exec-3] DEBUG : Detected org.springframework.web.servlet.support.SessionFlashMapManager@324a8b8f
+2025-09-26 10:13:11 [http-nio-8080-exec-3] DEBUG : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-09-26 10:13:11 [http-nio-8080-exec-3] INFO  : Completed initialization in 4 ms
+2025-09-26 10:13:11 [http-nio-8080-exec-3] ERROR : JWT token is expired: JWT expired at 2025-09-25T00:35:05Z. Current time: 2025-09-26T15:13:11Z, a difference of 139086435 milliseconds.  Allowed clock skew: 0 milliseconds.
+2025-09-26 10:13:11 [http-nio-8080-exec-3] ERROR : Unauthorized error: Full authentication is required to access this resource
+2025-09-26 10:13:21 [http-nio-8080-exec-2] DEBUG : POST "/api/v1/auth/signin", parameters={}
+2025-09-26 10:13:21 [http-nio-8080-exec-2] DEBUG : Mapped to com.sonda.mastercard.api.apiposandroidsuite.controller.AuthController#authenticateUser(LoginRequest)
+2025-09-26 10:13:21 [http-nio-8080-exec-2] DEBUG : Read "application/json;charset=UTF-8" to [com.sonda.mastercard.api.apiposandroidsuite.payload.request.LoginRequest@491aa858]
+2025-09-26 10:13:22 [http-nio-8080-exec-2] ERROR : Duplicate entry '2' for key 'refreshtoken.UK81otwtvdhcw7y3ipoijtlb1g3'
+2025-09-26 10:13:22 [http-nio-8080-exec-2] DEBUG : Failed to complete request: org.springframework.dao.DataIntegrityViolationException: could not execute statement [Duplicate entry '2' for key 'refreshtoken.UK81otwtvdhcw7y3ipoijtlb1g3'] [insert into refreshtoken (expiry_date,token,user_id,id) values (?,?,?,?)]; SQL [insert into refreshtoken (expiry_date,token,user_id,id) values (?,?,?,?)]; constraint [refreshtoken.UK81otwtvdhcw7y3ipoijtlb1g3]
+2025-09-26 10:13:22 [http-nio-8080-exec-2] ERROR : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.dao.DataIntegrityViolationException: could not execute statement [Duplicate entry '2' for key 'refreshtoken.UK81otwtvdhcw7y3ipoijtlb1g3'] [insert into refreshtoken (expiry_date,token,user_id,id) values (?,?,?,?)]; SQL [insert into refreshtoken (expiry_date,token,user_id,id) values (?,?,?,?)]; constraint [refreshtoken.UK81otwtvdhcw7y3ipoijtlb1g3]] with root cause
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '2' for key 'refreshtoken.UK81otwtvdhcw7y3ipoijtlb1g3'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:134)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:55)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:194)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:132)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:104)
+	at org.hibernate.action.internal.EntityInsertAction.execute(EntityInsertAction.java:110)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:644)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:511)
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:414)
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1429)
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:491)
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2354)
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1978)
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:169)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:267)
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:101)
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:562)
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.processCommit(AbstractPlatformTransactionManager.java:795)
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.commit(AbstractPlatformTransactionManager.java:758)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.commitTransactionAfterReturning(TransactionAspectSupport.java:698)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:416)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:138)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:165)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223)
+	at jdk.proxy4/jdk.proxy4.$Proxy158.save(Unknown Source)
+	at com.sonda.mastercard.api.apiposandroidsuite.security.services.RefreshTokenService.createRefreshToken(RefreshTokenService.java:43)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:724)
+	at com.sonda.mastercard.api.apiposandroidsuite.security.services.RefreshTokenService$$SpringCGLIB$$0.createRefreshToken(<generated>)
+	at com.sonda.mastercard.api.apiposandroidsuite.controller.AuthController.authenticateUser(AuthController.java:84)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:125)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:119)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at com.sonda.mastercard.api.apiposandroidsuite.security.jwt.AuthTokenFilter.doFilterInternal(AuthTokenFilter.java:53)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:319)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$4(HandlerMappingIntrospector.java:267)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:240)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1769)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2025-09-26 10:13:22 [http-nio-8080-exec-2] ERROR : Unauthorized error: Full authentication is required to access this resource
+2025-09-26 10:20:00 [http-nio-8080-exec-6] DEBUG : POST "/api/v1/auth/signin", parameters={}
+2025-09-26 10:20:00 [http-nio-8080-exec-6] DEBUG : Mapped to com.sonda.mastercard.api.apiposandroidsuite.controller.AuthController#authenticateUser(LoginRequest)
+2025-09-26 10:20:00 [http-nio-8080-exec-6] DEBUG : Read "application/json;charset=UTF-8" to [com.sonda.mastercard.api.apiposandroidsuite.payload.request.LoginRequest@1a72c32d]
+2025-09-26 10:20:00 [http-nio-8080-exec-6] DEBUG : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2025-09-26 10:20:00 [http-nio-8080-exec-6] DEBUG : Writing [com.sonda.mastercard.api.apiposandroidsuite.payload.response.JwtResponse@289d4d8]
+2025-09-26 10:20:00 [http-nio-8080-exec-6] DEBUG : Completed 200 OK
+2025-09-26 10:22:06 [http-nio-8080-exec-9] DEBUG : POST "/api/v1/auth/signin", parameters={}
+2025-09-26 10:22:06 [http-nio-8080-exec-9] DEBUG : Mapped to com.sonda.mastercard.api.apiposandroidsuite.controller.AuthController#authenticateUser(LoginRequest)
+2025-09-26 10:22:06 [http-nio-8080-exec-9] DEBUG : Read "application/json;charset=UTF-8" to [com.sonda.mastercard.api.apiposandroidsuite.payload.request.LoginRequest@3c22adcb]
+2025-09-26 10:22:06 [http-nio-8080-exec-9] DEBUG : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2025-09-26 10:22:06 [http-nio-8080-exec-9] DEBUG : Writing [com.sonda.mastercard.api.apiposandroidsuite.payload.response.JwtResponse@27e02894]
+2025-09-26 10:22:06 [http-nio-8080-exec-9] DEBUG : Completed 200 OK
+2025-09-26 10:22:20 [http-nio-8080-exec-10] DEBUG : GET "/api/v1/master/log", parameters={}
+2025-09-26 10:22:20 [http-nio-8080-exec-10] DEBUG : Mapped to com.sonda.mastercard.api.apiposandroidsuite.controller.EmployeeController#log()
+2025-09-26 10:22:20 [http-nio-8080-exec-10] INFO  : Log level: INFO
+2025-09-26 10:22:20 [http-nio-8080-exec-10] ERROR : Log level: ERROR
+2025-09-26 10:22:20 [http-nio-8080-exec-10] WARN  : Log level: WARN
+2025-09-26 10:22:20 [http-nio-8080-exec-10] DEBUG : Using 'text/plain', given [*/*] and supported [text/plain, */*, application/json, application/*+json, application/yaml]
+2025-09-26 10:22:20 [http-nio-8080-exec-10] DEBUG : Writing ["Hey! You can check the output in the logs"]
+2025-09-26 10:22:20 [http-nio-8080-exec-10] DEBUG : Completed 200 OK
+2025-09-26 10:22:33 [http-nio-8080-exec-1] ERROR : JWT token is expired: JWT expired at 2025-09-23T16:47:58Z. Current time: 2025-09-26T15:22:33Z, a difference of 254075973 milliseconds.  Allowed clock skew: 0 milliseconds.
+2025-09-26 10:22:33 [http-nio-8080-exec-1] DEBUG : GET "/api/v1/master/employeesBy/1", parameters={}
+2025-09-26 10:22:33 [http-nio-8080-exec-1] DEBUG : Mapped to com.sonda.mastercard.api.apiposandroidsuite.controller.EmployeeController#getEmployeeByApiId(Long)
+2025-09-26 10:22:33 [http-nio-8080-exec-1] DEBUG : Failed to complete request: org.springframework.security.authorization.AuthorizationDeniedException: Access Denied
+2025-09-26 10:22:33 [http-nio-8080-exec-1] ERROR : Unauthorized error: Full authentication is required to access this resource
+2025-09-26 10:22:41 [http-nio-8080-exec-3] DEBUG : GET "/api/v1/master/employeesBy/1", parameters={}
+2025-09-26 10:22:41 [http-nio-8080-exec-3] DEBUG : Mapped to com.sonda.mastercard.api.apiposandroidsuite.controller.EmployeeController#getEmployeeByApiId(Long)
+2025-09-26 10:22:41 [http-nio-8080-exec-3] DEBUG : Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2025-09-26 10:22:41 [http-nio-8080-exec-3] DEBUG : Writing [{data=com.sonda.mastercard.api.apiposandroidsuite.models.Employee@65647e22, message=com.sonda.master (truncated)...]
+2025-09-26 10:22:41 [http-nio-8080-exec-3] DEBUG : Completed 200 OK
+2025-09-26 10:34:11 [HikariPool-1:housekeeper] WARN  : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m1s275ms74µs200ns).
+2025-09-26 12:30:44 [HikariPool-1:housekeeper] WARN  : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m1s517ms580µs).
+2025-09-26 13:31:36 [HikariPool-1:housekeeper] WARN  : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h51s897ms389µs400ns).
+2025-09-26 14:15:43 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown initiated...
+2025-09-26 14:15:43 [SpringApplicationShutdownHook] INFO  : HikariPool-1 - Shutdown completed.
